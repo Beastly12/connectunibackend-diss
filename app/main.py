@@ -38,7 +38,7 @@ app = FastAPI(lifespan=lifespan)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "https://d1hl36km7a0922.cloudfront.net",
+        "https://app.centreun.site",
         "http://localhost:5173",
         "http://127.0.0.1:5173",
     ],

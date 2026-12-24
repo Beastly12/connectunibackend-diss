@@ -12,9 +12,9 @@ Backend API powering ConnectUni — a full-stack university networking platform 
 
 | Service | URL |
 |----------|------|
-| Web Application | https://d1hl36km7a0922.cloudfront.net |
-| Production API | https://connectuni-api.ddns.net |
-| API Documentation | https://connectuni-api.ddns.net/docs |
+| Web Application | https://app.centreun.site |
+| Production API | https://api.centreun.site |
+| API Documentation | https://api.centreun.site/docs |
 
 ---
 
